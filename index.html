@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelDreams - Descubre tu próximo destino</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">✈</span>
+                TravelDreams
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Inicio</a></li>
+                <li><a href="about.html" class="nav-link">Sobre Nosotros</a></li>
+                <li><a href="contact.html" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Introduction -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Descubre el Mundo</h1>
+            <p class="hero-subtitle">Tu próxima aventura comienza aquí. Explora destinos únicos, playas paradisíacas y templos milenarios que transformarán tu forma de ver el mundo.</p>
+            <a href="#destinations" class="btn btn-primary">Explorar Destinos</a>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- Destinations Section -->
+    <main id="destinations">
+        
+        <!-- Beach Recommendation -->
+        <section class="destination-section beach-section">
+            <div class="section-header">
+                <span class="section-tag">Playas Paradisíacas</span>
+                <h2 class="section-title">Maldivas</h2>
+                <p class="section-description">Un archipiélago de ensueño donde el agua turquesa se funde con el cielo. Las Maldivas ofrecen la experiencia de playa más exclusiva del planeta, con bungalows sobre el agua y arrecifes de coral vírgenes.</p>
+            </div>
+            <div class="destination-gallery">
+                <div class="gallery-item gallery-item-large">
+                    <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800&q=80" alt="Playa de Maldivas con agua cristalina">
+                    <div class="gallery-overlay">
+                        <span>Aguas Cristalinas</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=600&q=80" alt="Bungalow sobre el agua en Maldivas">
+                    <div class="gallery-overlay">
+                        <span>Bungalows Exclusivos</span>
+                    </div>
+                </div>
+            </div>
+            <div class="destination-features">
+                <div class="feature">
+                    <span class="feature-icon">🌊</span>
+                    <span>Snorkel & Buceo</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🌅</span>
+                    <span>Atardeceres Únicos</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🐠</span>
+                    <span>Vida Marina</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Temple Recommendation -->
+        <section class="destination-section temple-section">
+            <div class="section-header">
+                <span class="section-tag">Templos Ancestrales</span>
+                <h2 class="section-title">Angkor Wat, Camboya</h2>
+                <p class="section-description">El templo más grande del mundo, una obra maestra de la arquitectura jemer del siglo XII. Un lugar donde la historia, la espiritualidad y la naturaleza se entrelazan en perfecta armonía.</p>
+            </div>
+            <div class="destination-gallery reverse">
+                <div class="gallery-item gallery-item-large">
+                    <img src="https://images.unsplash.com/photo-1600577916048-804c9191a1c1?w=800&q=80" alt="Templo de Angkor Wat al amanecer">
+                    <div class="gallery-overlay">
+                        <span>Amanecer en Angkor</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1569683795645-b62e50fbf103?w=600&q=80" alt="Detalles arquitectónicos de Angkor Wat">
+                    <div class="gallery-overlay">
+                        <span>Arte Jemer</span>
+                    </div>
+                </div>
+            </div>
+            <div class="destination-features">
+                <div class="feature">
+                    <span class="feature-icon">🏛️</span>
+                    <span>Patrimonio UNESCO</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">📸</span>
+                    <span>Fotografía Única</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🧘</span>
+                    <span>Espiritualidad</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Country Recommendation -->
+        <section class="destination-section country-section">
+            <div class="section-header">
+                <span class="section-tag">Destino País</span>
+                <h2 class="section-title">Japón</h2>
+                <p class="section-description">Donde la tradición milenaria convive con la tecnología más avanzada. Desde los templos de Kioto hasta el neón de Tokio, Japón ofrece una experiencia que desafía todas las expectativas.</p>
+            </div>
+            <div class="destination-gallery">
+                <div class="gallery-item gallery-item-large">
+                    <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800&q=80" alt="Templo tradicional japonés con Monte Fuji">
+                    <div class="gallery-overlay">
+                        <span>Monte Fuji</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=600&q=80" alt="Calles tradicionales de Kioto">
+                    <div class="gallery-overlay">
+                        <span>Kioto Tradicional</span>
+                    </div>
+                </div>
+            </div>
+            <div class="destination-features">
+                <div class="feature">
+                    <span class="feature-icon">🍣</span>
+                    <span>Gastronomía</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🎎</span>
+                    <span>Cultura Única</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🚄</span>
+                    <span>Tecnología</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="logo-icon">✈</span>
+                <span>TravelDreams</span>
+            </div>
+            <p class="footer-text">Inspirando viajeros desde 2024</p>
+            <div class="footer-links">
+                <a href="index.html">Inicio</a>
+                <a href="about.html">Sobre Nosotros</a>
+                <a href="contact.html">Contacto</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 TravelDreams. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
